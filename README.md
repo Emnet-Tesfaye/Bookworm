@@ -63,9 +63,6 @@ Run these in order on the new database.
 ```sql
 INSERT INTO users (username, email, password_hash)
 VALUES ('test_reader', 'reader@example.com', 'fake_hash');
-```
-
-Observed: _write your result here_
 
 **2. Duplicate email (should fail)**
 
@@ -74,7 +71,6 @@ INSERT INTO users (username, email, password_hash)
 VALUES ('second_reader', 'reader@example.com', 'fake_hash');
 ```
 
-Observed: _write your result here_
 
 **3. Missing title (should fail)**
 
@@ -90,12 +86,10 @@ Observed: _write your result here_
 INSERT INTO user_books (user_id, book_id) VALUES (999, 999);
 ```
 
-Observed: _write your result here_
-
 ## Future Development
 
 Build an Express API for accounts, book search, library management, reading sessions and reviews.
 
 ## Author
 
-_Your name_
+Emnet Tesfaye
